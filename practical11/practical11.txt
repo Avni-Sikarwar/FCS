@@ -1,0 +1,143 @@
+INTRODUCTION TO CLOUD-BASED VIRTUAL MACHINES
+
+1. INTRODUCTION
+
+A virtual machine (VM) is a software-based
+computer that runs an operating system and
+applications using virtualized hardware resources.
+
+Cloud-based virtual machines are hosted on cloud
+platforms and can be accessed remotely through
+the internet.
+
+2. WHAT IS CLOUD COMPUTING?
+
+Cloud computing provides computing resources
+such as servers, storage, networking, and software
+over the internet.
+
+Examples:
+1. Amazon Web Services (AWS)
+2. Microsoft Azure
+3. Google Cloud Platform (GCP)
+
+3. WHAT IS A VIRTUAL MACHINE?
+
+A virtual machine is an isolated computing
+environment that behaves like a physical computer.
+
+It contains:
+1. Virtual CPU
+2. Virtual Memory (RAM)
+3. Virtual Storage
+4. Operating System
+5. Network Interface
+
+4. STEPS TO CREATE A CLOUD VIRTUAL MACHINE
+
+1. Open a cloud computing platform.
+2. Create an account or sign in.
+3. Navigate to the virtual machine or compute service.
+4. Select Ubuntu Linux as the operating system.
+5. Choose an appropriate instance size.
+6. Configure storage.
+7. Configure network access and SSH security.
+8. Create or select an SSH key pair.
+9. Launch the virtual machine.
+10. Connect to the VM using SSH.
+
+5. CONNECTING TO THE VIRTUAL MACHINE
+
+SSH (Secure Shell) is a protocol used to
+securely access and manage remote computers.
+
+Command:
+
+ssh -i key.pem ubuntu@PUBLIC_IP_ADDRESS
+
+Note:
+Replace key.pem with the actual private key file
+and PUBLIC_IP_ADDRESS with the VM's public IP.
+
+6. BASIC LINUX OPERATIONS ON THE VM
+
+pwd:
+Displays the current working directory.
+
+ls:
+Lists files and directories.
+
+cd:
+Changes the current directory.
+
+mkdir:
+Creates a new directory.
+
+touch:
+Creates an empty file.
+
+cat:
+Displays file contents.
+
+cp:
+Copies files.
+
+mv:
+Moves or renames files.
+
+rm:
+Removes files.
+
+uname -a:
+Displays system information.
+
+df -h:
+Displays disk space usage.
+
+free -h:
+Displays memory usage.
+
+7. ADVANTAGES OF CLOUD VIRTUAL MACHINES
+
+1. Remote accessibility.
+2. Flexible computing resources.
+3. Easy scalability.
+4. Reduced hardware requirements.
+5. Cost-effective resource management.
+6. Support for multiple operating systems.
+
+8. PRACTICAL ACTIVITIES
+
+Activity 1:
+Create an Ubuntu virtual machine using a
+cloud computing platform.
+
+Activity 2:
+Connect to the virtual machine using SSH.
+
+Activity 3:
+Execute pwd, ls, and uname commands.
+
+Activity 4:
+Create a directory named VMPractice.
+
+Activity 5:
+Create and view a sample text file.
+
+Activity 6:
+Copy and rename files.
+
+Activity 7:
+Check disk and memory usage using df -h
+and free -h.
+
+9. CONCLUSION
+
+Cloud-based virtual machines provide remote
+access to computing resources through the internet.
+
+In this experiment, a Linux-based virtual machine
+is created and configured using a cloud platform.
+
+Basic Linux operations are performed on the
+virtual machine through a remote terminal.
