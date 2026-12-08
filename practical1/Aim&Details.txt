@@ -1,0 +1,32 @@
+Name: Avni Sikarwar
+Roll No.: 2610990082
+Section: G9
+
+Experiment 1: Linux Environment, GCC Compiler, and Makefile Automation
+
+Aim:
+a) Installation, Configuration & Customisations of Linux
+b) Introduction to GCC compiler: Basics of GCC, Compilation of program, Execution of program
+c) Time stamping, Automating the execution using Makefile
+
+Theory & Details:
+
+a) Installation, Configuration & Customisations of Linux:
+- Linux is an open-source Unix-like operating system kernel. Common distributions include Ubuntu, Fedora, and Debian.
+- Installation involves creating bootable media, partitioning storage (root '/', swap, '/home'), and configuring user accounts and timezones.
+- Configuration & Customisation includes updating package repositories (`sudo apt update && sudo apt upgrade`), installing essential build tools (`build-essential`), configuring shell environments (`.bashrc`, aliases, custom PATH variables), and setting file/directory permissions (`chmod`, `chown`).
+
+b) Introduction to GCC Compiler:
+- GCC (GNU Compiler Collection) is the standard compiler system used in Linux for C, C++, and other languages.
+- Compilation Stages:
+  1. Preprocessing (`gcc -E hello.c -o hello.i`): Expands macros and includes header files.
+  2. Compilation (`gcc -S hello.i -o hello.s`): Translates preprocessed code into assembly language.
+  3. Assembly (`gcc -c hello.s -o hello.o`): Converts assembly code into machine-readable object code.
+  4. Linking (`gcc hello.o -o hello`): Links object files with standard libraries to produce an executable binary.
+- Direct Compilation & Execution:
+  - Compile: `gcc hello.c -o hello`
+  - Execute: `./hello`
+
+c) Time Stamping & Automating Execution using Makefile:
+- Time Stamping: Every file in Linux stores timestamps (mtime for modification time, atime for access time, ctime for status change time). The `make` utility compares the modification timestamps (`mtime`) of target files against their prerequisite source files. If a source file is newer than the target binary, `make` recompiles only the modified components.
+- Makefile Automation: A `Makefile` defines rules consisting of targets, dependencies, and shell commands (indented with a Tab), streamlining multi-step compilation, execution, and cleanup (`make`, `make run`, `make clean`).
