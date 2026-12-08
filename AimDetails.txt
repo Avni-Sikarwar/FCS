@@ -1,0 +1,10 @@
+Student Name: Avni Sikarwar
+Roll Number: 2610990082
+Section: G9
+
+Aim: Execute the basic and user status commands like: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options.
+
+REPOSITORY STRUCTURE
+1. Aim&Details.txt          - Contains student credentials and experiment aim.
+2. Theory.txt               - Theoretical guide, syntax, and options for the commands.
+3. status_commands_demo.sh  - Executable shell script demonstrating the commands safely.
