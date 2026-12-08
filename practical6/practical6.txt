@@ -1,0 +1,341 @@
+
+Linux Memory Management
+ 1. Overview
+
+Memory management is an important function of
+the Linux Operating System. It manages the
+allocation and utilization of RAM and virtual
+memory among different running processes.
+
+Linux uses virtual memory to provide each
+process with its own virtual address space.
+
+ Main Functions
+
+- Memory allocation and deallocation.
+- Virtual memory management.
+- Paging and swapping.
+- Memory protection.
+- Sharing memory between processes.
+- Efficient utilization of RAM.
+
+ 2. free Command
+
+ Definition
+
+The free command displays the amount of used
+and available memory in the Linux system.
+
+ Syntax
+
+```bash
+free [options]
+```
+
+ Examples
+
+```bash
+free
+free -h
+free -m
+free -g
+free -b
+```
+
+ Options
+
+- `free -h`: Displays human-readable values.
+- `free -m`: Displays memory in megabytes.
+- `free -g`: Displays memory in gigabytes.
+- `free -b`: Displays memory in bytes.
+- `free -k`: Displays memory in kilobytes.
+- `free -s 2`: Updates memory statistics every
+  two seconds.
+- `free -t`: Displays total memory and swap.
+
+Important Fields
+
+- Total: Total installed memory.
+- Used: Memory currently in use.
+- Free: Completely unused memory.
+- Shared: Memory mainly used by tmpfs.
+- Buff/cache: Memory used for buffers and cache.
+- Available: Estimated memory available for
+  new applications without swapping.
+
+ 3. vmstat Command
+
+Definition
+
+The vmstat command reports information about
+processes, memory, paging, block I/O and CPU
+activity.
+
+Syntax
+
+```bash
+vmstat [options] [delay] [count]
+```
+
+Examples
+
+```bash
+vmstat
+vmstat 1
+vmstat 1 5
+vmstat -s
+vmstat -d
+```
+ Options
+
+- `vmstat -s`: Displays memory statistics.
+- `vmstat -d`: Displays disk statistics.
+- `vmstat -a`: Displays active and inactive
+  memory.
+- `vmstat 1 5`: Updates every second for
+  five reports.
+
+ Important Fields
+
+- r: Number of runnable processes.
+- b: Number of blocked processes.
+- swpd: Virtual memory used.
+- free: Idle memory.
+- buff: Memory used as buffers.
+- cache: Memory used as cache.
+- si: Memory swapped in per second.
+- so: Memory swapped out per second.
+- us: CPU time spent in user processes.
+- sy: CPU time spent in system processes.
+- id: CPU idle time.
+- wa: CPU time waiting for I/O.
+
+ 4. Memory Allocation System Calls
+
+ A. malloc()
+
+Definition:
+
+malloc() stands for Memory Allocation.
+
+It is a C library function used to allocate
+a specified amount of memory dynamically
+during program execution.
+
+Syntax:
+
+```c
+ptr = (int *)malloc(n * sizeof(int));
+```
+
+Example:
+
+```c
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int *ptr;
+    int n = 5;
+
+    ptr = (int *)malloc(n * sizeof(int));
+
+    if (ptr == NULL)
+    {
+        printf("Memory allocation failed\n");
+        return 1;
+    }
+
+    for (int i = 0; i < n; i++)
+    {
+        ptr[i] = (i + 1) * 10;
+    }
+
+    printf("Allocated memory values:\n");
+
+    for (int i = 0; i < n; i++)
+    {
+        printf("%d ", ptr[i]);
+    }
+
+    free(ptr);
+
+    return 0;
+}
+```
+
+Features:
+
+- Allocates memory dynamically.
+- Memory is allocated from the process heap
+  or another suitable allocator-managed area.
+- Returns a pointer to allocated memory.
+- Returns NULL if allocation fails.
+- Allocated memory is uninitialized.
+- free() releases the allocated block.
+
+### B. sbrk()
+
+Definition:
+
+sbrk() is a Unix system interface used to
+change the program break, which determines
+the end of the process data segment.
+
+Syntax:
+
+```c
+void *sbrk(intptr_t increment);
+```
+
+Example:
+
+```c
+#include <stdio.h>
+#include <unistd.h>
+
+int main()
+{
+    void *initial_break;
+    void *new_break;
+
+    initial_break = sbrk(0);
+
+    printf("Initial program break: %p\n",
+           initial_break);
+
+    new_break = sbrk(1024);
+
+    if (new_break == (void *)-1)
+    {
+        perror("sbrk failed");
+        return 1;
+    }
+
+    printf("Previous break: %p\n", new_break);
+
+    printf("Current program break: %p\n",
+           sbrk(0));
+
+    return 0;
+}
+```
+
+Features:
+
+- Changes the process program break.
+- Positive increment increases the data segment.
+- Negative increment decreases the break.
+- `sbrk(0)` returns the current program break.
+- It is a low-level interface and is not
+  recommended for ordinary application memory
+  management.
+- It may interfere with the memory allocator.
+
+Note: Modern memory allocators may use mmap()
+as well as heap-based allocation. malloc() is
+not simply a direct call to sbrk().
+
+## 5. Analysing Memory Utilization of Processes
+
+Linux provides several commands and files to
+observe process memory utilization.
+
+### A. ps Command
+
+Displays process information.
+
+```bash
+ps aux
+ps aux --sort=-%mem
+```
+
+Important columns:
+
+- PID: Process ID.
+- %MEM: Percentage of physical memory used.
+- RSS: Resident memory in RAM.
+- VSZ: Virtual memory size.
+- COMMAND: Process name.
+
+### B. /proc/meminfo
+
+Contains detailed information about system
+memory utilization.
+
+```bash
+cat /proc/meminfo
+```
+
+Important entries:
+
+- MemTotal
+- MemFree
+- MemAvailable
+- Buffers
+- Cached
+- SwapTotal
+- SwapFree
+
+### C. Process Memory Information
+
+```bash
+cat /proc/PID/status
+```
+
+Replace PID with the actual process ID.
+
+Important fields:
+
+- VmSize: Virtual memory size.
+- VmRSS: Resident set size.
+- VmData: Data segment size.
+- VmStk: Stack size.
+- VmSwap: Swapped memory.
+
+### D. top Command
+
+Displays running processes and their
+resource utilization in real time.
+
+```bash
+top
+```
+
+Press q to exit.
+
+## 6. Practical Analysis
+
+The following observations can be made:
+
+1. The free command displays total, used,
+   free and available memory.
+2. The vmstat command provides information
+   about memory, paging and CPU activity.
+3. The ps command identifies processes
+   consuming higher amounts of RAM.
+4. malloc() allocates memory dynamically
+   during program execution.
+5. sbrk() changes the process program break.
+6. The /proc filesystem provides detailed
+   information about system and process memory.
+
+## 7. Conclusion
+
+In this experiment, we studied Linux memory
+management and its important commands.
+
+We implemented free and vmstat to observe
+system memory utilization and virtual memory
+statistics.
+
+We also studied dynamic memory allocation
+using malloc() and sbrk().
+
+Finally, we analysed the memory consumption
+of running processes using ps, top and
+the /proc filesystem.
+
+Thus, we understood how Linux allocates,
+manages and utilizes memory efficiently.
