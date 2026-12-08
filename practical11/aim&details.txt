@@ -1,0 +1,51 @@
+Student Name: Avni Sikarwar
+Roll No.: 2610990082
+Section: G9
+
+AIM:
+To create and configure a cloud-based virtual
+machine and perform basic Linux operations on the
+virtual machine.
+
+SOFTWARE REQUIREMENTS:
+1. Computer or Laptop
+2. Internet Connection
+3. Cloud Computing Platform (AWS/Azure/Google Cloud)
+4. Linux Operating System (Ubuntu)
+5. SSH Client
+6. Terminal / Command Prompt
+
+OBJECTIVES:
+1. To understand the concept of virtual machines.
+2. To understand cloud-based computing.
+3. To create a virtual machine using a cloud platform.
+4. To configure a Linux-based virtual machine.
+5. To connect to the virtual machine using SSH.
+6. To perform basic Linux commands.
+7. To understand remote server management.
+
+VIRTUAL MACHINE CONFIGURATION:
+Operating System: Ubuntu Linux
+Instance Type: Small / Free-tier eligible
+Access Method: SSH
+Storage: Cloud-based virtual disk
+
+COMMANDS USED:
+1. ssh - Connect to a remote virtual machine.
+2. pwd - Display current working directory.
+3. ls - List files and directories.
+4. mkdir - Create a directory.
+5. touch - Create an empty file.
+6. cat - Display file contents.
+7. cd - Change directory.
+8. cp - Copy files.
+9. mv - Move or rename files.
+10. rm - Remove files.
+11. uname -a - Display system information.
+12. df -h - Display disk usage.
+13. free -h - Display memory usage.
+
+RESULT:
+Successfully created and configured a cloud-based
+virtual machine and performed basic Linux
+operations on the virtual machine.
