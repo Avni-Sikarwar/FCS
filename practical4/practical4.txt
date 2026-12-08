@@ -1,0 +1,157 @@
+BASIC AND USER STATUS COMMANDS IN LINUX OS
+
+This document covers the theoretical concepts, syntax, and commonly used options for basic system utilities, privilege management, documentation, and user status commands in Linux.
+
+1. PRIVILEGE AND USER SWITCHING COMMANDS
+
+a) su (Switch User)
+Used to switch the current user session to another user account (defaults to root if no username is provided).
+Syntax: su [OPTIONS] [USERNAME]
+Common Options:
+  - or -l : Starts a login shell with the target user's environment variables and home directory.
+  -c CMD  : Executes a single command as the target user and immediately returns to the original shell.
+  -s SHELL: Specifies which shell to run instead of the target user's default shell.
+
+b) sudo (Superuser Do)
+Allows a permitted user to execute a command as the superuser (root) or another user, as configured in the /etc/sudoers file.
+Syntax: sudo [OPTIONS] COMMAND
+Common Options:
+  -u USER : Runs the command as the specified user instead of root.
+  -l      : Lists the allowed and forbidden commands for the invoking user.
+  -i      : Runs the shell specified by the target user's password database entry as a login shell.
+  -v      : Updates the user's cached credentials without running a command.
+
+
+2. HELP AND COMMAND HISTORY UTILITIES
+
+a) man (Manual Pages)
+Displays the formatted system reference manuals for commands, system calls, library functions, and configuration files.
+Syntax: man [OPTIONS] [SECTION] PAGE
+Common Options:
+  -k KEYWORD : Searches the short manual page descriptions for the given keyword (equivalent to apropos).
+  -f PAGE    : Displays a one-line summary of the manual page (equivalent to whatis).
+  -a         : Displays all matching manual pages in succession rather than stopping after the first match.
+
+b) help (Shell Built-in Help)
+Displays usage information and options specifically for shell built-in commands (such as cd, pwd, history, echo).
+Syntax: help [OPTIONS] [PATTERN]
+Common Options:
+  -d : Outputs a short description for each matching topic.
+  -s : Outputs only a short usage synopsis for each matching topic.
+  -m : Displays usage in pseudo-manpage format.
+
+c) history (Command History)
+Displays or manipulates the list of previously executed commands stored in the shell's history buffer.
+Syntax: history [OPTIONS] [N]
+Common Options:
+  N     : Displays only the last N commands.
+  -c    : Clears the current session's history list.
+  -d N  : Deletes the history entry at offset/line number N.
+  -w    : Writes the current history list to the history file (~/.bash_history).
+
+
+3. USER INFORMATION AND TERMINAL COMMANDS
+
+a) who (Show Who Is Logged On)
+Displays information about all users currently logged into the system, including their terminal, login time, and remote host.
+Syntax: who [OPTIONS]
+Common Options:
+  -b : Displays the time of the last system boot.
+  -H : Prints column headings above the output.
+  -q : Quick mode; prints only login names and the total count of logged-in users.
+  -r : Prints the current system runlevel.
+
+b) whoami (Print Effective User ID)
+Prints the username associated with the current effective user ID.
+Syntax: whoami [OPTIONS]
+Common Options:
+  --help    : Displays help information and exits.
+  --version : Outputs version information and exits.
+
+c) id (Print User and Group IDs)
+Displays the real and effective User ID (UID), Group ID (GID), and supplementary groups for the current or specified user.
+Syntax: id [OPTIONS] [USERNAME]
+Common Options:
+  -u : Prints only the effective User ID (UID).
+  -g : Prints only the effective primary Group ID (GID).
+  -G : Prints all Group IDs (primary and supplementary).
+  -n : Prints the name instead of the numeric ID (used alongside -u, -g, or -G).
+
+d) tty (Print Terminal Name)
+Prints the file name of the terminal connected to standard input.
+Syntax: tty [OPTIONS]
+Common Options:
+  -s : Silent mode; prints nothing and only returns an exit status indicating whether standard input is a terminal.
+
+
+4. SYSTEM INFORMATION AND RESOURCE COMMANDS
+
+a) uname (Print System Information)
+Displays basic information about the operating system kernel and machine hardware.
+Syntax: uname [OPTIONS]
+Common Options:
+  -a : Prints all available system information in order.
+  -s : Prints the kernel name (e.g., Linux).
+  -r : Prints the kernel release version.
+  -m : Prints the machine hardware architecture (e.g., x86_64, aarch64).
+  -o : Prints the operating system name (e.g., GNU/Linux).
+
+b) uptime (System Uptime and Load Average)
+Displays how long the system has been running, the number of currently logged-in users, and the system load averages for the past 1, 5, and 15 minutes.
+Syntax: uptime [OPTIONS]
+Common Options:
+  -p : Pretty mode; displays uptime in a clean, human-readable format (e.g., up 2 hours, 15 minutes).
+  -s : Displays the exact date and time since the system has been up (boot timestamp).
+
+c) free (Display Memory Usage)
+Displays the total amount of free and used physical (RAM) and swap memory in the system, as well as buffers and caches used by the kernel.
+Syntax: free [OPTIONS]
+Common Options:
+  -h : Human-readable mode; automatically scales sizes to B, Ki, Mi, Gi, etc.
+  -m : Displays memory sizes in mebibytes (MiB).
+  -g : Displays memory sizes in gibibytes (GiB).
+  -t : Displays a total line summing physical and swap memory.
+
+d) hostname (Show or Set System Host Name)
+Displays or temporarily sets the system's network host name.
+Syntax: hostname [OPTIONS]
+Common Options:
+  -i : Displays the IP address(es) associated with the host name.
+  -I : Displays all network IP addresses assigned to the host.
+  -f : Displays the Fully Qualified Domain Name (FQDN).
+  -s : Displays the short host name (cut at the first dot).
+
+
+5. DATE, CALENDAR, AND SYSTEM CONTROL COMMANDS
+
+a) date (Print or Set System Date and Time)
+Displays the current system date and time or formats it using custom format specifiers.
+Syntax: date [OPTIONS] [+FORMAT]
+Common Options:
+  -u         : Prints or sets Coordinated Universal Time (UTC).
+  +"%Y-%m-%d" : Formats output as YYYY-MM-DD.
+  +"%H:%M:%S" : Formats output as 24-hour HH:MM:SS.
+  -d STRING  : Displays the time described by STRING rather than "now" (e.g., date -d "yesterday").
+
+b) cal (Display a Calendar)
+Displays a formatted text calendar in the terminal.
+Syntax: cal [OPTIONS] [[MONTH] YEAR]
+Common Options:
+  -3 : Displays the previous, current, and next months side by side.
+  -y : Displays a calendar for the entire current year.
+  -m : Displays Monday as the first day of the week instead of Sunday.
+  -j : Displays Julian dates (day of the year, numbered 1 to 365/366).
+
+c) clear (Clear the Terminal Screen)
+Clears the visible terminal screen and scrollback buffer (if supported).
+Syntax: clear [OPTIONS]
+Common Options:
+  -x : Clears the visible screen without clearing the scrollback buffer.
+
+d) reboot (Reboot the System)
+Restarts the operating system safely by terminating running processes, syncing disks, and initiating a system reset (requires root/sudo privileges).
+Syntax: reboot [OPTIONS]
+Common Options:
+  -f : Force immediate reboot without cleanly shutting down services (unsafe unless system is hung).
+  -p : Powers off the machine instead of rebooting.
+  --no-wall : Does not send a broadcast warning message to logged-in users before rebooting.
