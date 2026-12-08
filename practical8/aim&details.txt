@@ -1,0 +1,44 @@
+Student Name: Avni Sikarwar
+Roll No.: 2610990082
+Section: G9
+
+AIM:
+To learn and execute basic Linux command-line
+operations for file management, directory
+navigation, file viewing, and obtaining command
+help through the terminal.
+
+SOFTWARE REQUIREMENTS:
+1. Linux Operating System / Ubuntu
+2. Linux Terminal
+3. Text Editor
+
+OBJECTIVES:
+1. To understand the Linux command-line interface.
+2. To learn directory navigation commands.
+3. To perform file and directory management.
+4. To view file contents using Linux commands.
+5. To obtain help about Linux commands.
+6. To understand basic terminal operations.
+
+COMMANDS USED:
+1. pwd - Display current working directory.
+2. ls - List files and directories.
+3. cd - Change directory.
+4. mkdir - Create a directory.
+5. touch - Create an empty file.
+6. cp - Copy files.
+7. mv - Move or rename files.
+8. rm - Remove files.
+9. rmdir - Remove empty directories.
+10. cat - Display file contents.
+11. head - Display the first lines of a file.
+12. tail - Display the last lines of a file.
+13. man - Display command manual pages.
+14. --help - Display command help information.
+
+RESULT:
+Successfully learned and executed basic Linux
+command-line operations for file management,
+directory navigation, file viewing, and obtaining
+command help through the terminal.
