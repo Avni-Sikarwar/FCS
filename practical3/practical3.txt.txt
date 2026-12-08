@@ -1,0 +1,37 @@
+DIRECTORY-ORIENTED COMMANDS IN LINUX OS
+
+This document covers the theoretical concepts, syntax, and commonly used options for directory-oriented commands in Linux: cd, pwd, mkdir, and rmdir.
+
+1. pwd (Print Working Directory)
+The pwd command displays the full, absolute path of the current working directory from the root (/).
+Syntax: pwd [OPTIONS]
+Common Options:
+  -L : Prints the logical current working directory, preserving symbolic links (default behavior).
+  -P : Prints the physical current working directory, resolving all symbolic links to their actual target paths.
+
+2. cd (Change Directory)
+The cd command changes the current working directory of the shell session.
+Syntax: cd [OPTIONS] [DIRECTORY]
+Common Shortcuts & Options:
+  cd ~ or cd : Navigates to the current user's home directory.
+  cd ..      : Moves up one level to the parent directory.
+  cd -       : Switches back to the previous working directory and prints its path.
+  cd /       : Navigates directly to the root directory.
+  -L         : Follows symbolic links when changing directories (default).
+  -P         : Uses the physical directory structure without following symbolic links.
+
+3. mkdir (Make Directory)
+The mkdir command creates one or more new directories at the specified path.
+Syntax: mkdir [OPTIONS] DIRECTORY...
+Common Options:
+  -p      : Parents; creates parent directories as needed without throwing an error if they already exist (useful for nested directory trees).
+  -v      : Verbose; prints a confirmation message for each created directory.
+  -m MODE : Mode; sets the file permissions (e.g., 755 or 700) for the newly created directory at creation time.
+
+4. rmdir (Remove Empty Directories)
+The rmdir command deletes empty directories from the file system. If a directory contains any files or subdirectories, rmdir will refuse to delete it.
+Syntax: rmdir [OPTIONS] DIRECTORY...
+Common Options:
+  -p                         : Parents; removes the specified directory and its empty parent directories along the path.
+  -v                         : Verbose; outputs a diagnostic message for every directory processed.
+  --ignore-fail-on-non-empty : Suppresses error messages when attempting to remove a directory that is not empty.
