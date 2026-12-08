@@ -1,0 +1,64 @@
+PROCESS CREATION AND MANAGEMENT IN LINUX (fork, exec, wait)
+
+This document covers the theoretical concepts, system call syntax, parent-child relationships, and process lifecycle states in Linux.
+
+1. PROCESS CONCEPT AND HIERARCHY
+A process is an active program in execution. In Linux, every process (except PID 0/1) is created by an existing parent process, forming a strict tree hierarchy:
+  - PID (Process ID)  : A unique non-negative integer assigned to each active process.
+  - PPID (Parent PID) : The Process ID of the parent process that spawned the current process.
+  - Init / systemd    : The root ancestor process (PID 1) that adopts orphaned child processes.
+
+
+2. CORE PROCESS MANAGEMENT SYSTEM CALLS
+
+a) fork() - Create a Child Process
+The fork() system call creates a new process (child) by duplicating the calling process (parent). The child receives an exact copy of the parent's memory space, open file descriptors, and execution context.
+  - Header file : <unistd.h>, <sys/types.h>
+  - Syntax      : pid_t fork(void);
+  - Return Values:
+      < 0 : Process creation failed (e.g., system process limit reached).
+      = 0 : Returned to the newly created child process.
+      > 0 : Returned to the parent process (contains the PID of the new child).
+
+b) wait() and waitpid() - Synchronize with Child Process
+The wait() system call suspends execution of the calling parent process until one of its child processes terminates. It retrieves the child's exit status and cleans up its entry from the kernel process table.
+  - Header file : <sys/wait.h>, <sys/types.h>
+  - Syntax      : pid_t wait(int *wstatus);
+                  pid_t waitpid(pid_t pid, int *wstatus, int options);
+  - Return Value: The PID of the terminated child process, or -1 on error.
+  - Status Inspection Macros:
+      WIFEXITED(wstatus)   : Returns true if the child terminated normally via exit() or return.
+      WEXITSTATUS(wstatus) : Returns the 8-bit exit status code passed by the child.
+      WIFSIGNALED(wstatus) : Returns true if the child process was terminated by a signal.
+
+c) exec() Family - Replace Process Image
+The exec() family of functions replaces the current process's memory image (code, data, heap, stack) with a new executable program. Unlike fork(), exec() does not create a new process; the PID remains unchanged.
+  - Header file : <unistd.h>
+  - Common Variants:
+      execl(path, arg0, arg1, ..., NULL)  : Takes arguments as a NULL-terminated list; requires full executable path.
+      execlp(file, arg0, arg1, ..., NULL) : Searches the system PATH environment variable for the executable.
+      execv(path, argv[])                 : Takes arguments as a NULL-terminated array of strings.
+      execvp(file, argv[])                : Searches PATH and takes arguments as an array of strings.
+  - Return Value: Does not return on success (as the old program is overwritten). Returns -1 on failure and sets errno.
+
+
+3. PROCESS LIFECYCLE STATES IN LINUX
+During its lifetime, a Linux process transitions through several states:
+  1. Created / New       : Process is being initialized via fork().
+  2. Ready / Runnable (R): Process is loaded in memory and waiting in the CPU run queue.
+  3. Running (R)         : Instructions are actively being executed on a CPU core.
+  4. Sleeping / Blocked  : Waiting for an event or I/O completion.
+       - Interruptible (S)   : Can be woken up by signals or event completion.
+       - Uninterruptible (D) : Typically waiting on hardware/disk I/O; ignores signals until completion.
+  5. Stopped (T)         : Execution paused by a signal (e.g., SIGSTOP or Ctrl+Z).
+  6. Zombie / Defunct (Z): Process has finished execution, but its exit status has not yet been read by the parent via wait().
+  7. Terminated / Dead (X): Process entry is completely removed from the kernel process table.
+
+
+4. SPECIAL PARENT-CHILD BEHAVIOURS
+
+a) Zombie Process
+Occurs when a child process terminates before its parent calls wait(). The kernel releases the child's memory and resources, but retains its Process Control Block (PCB) slot in the process table so the parent can inspect its exit status. It appears with state 'Z' in the 'ps' command.
+
+b) Orphan Process
+Occurs when a parent process terminates while its child process is still running. The Linux kernel immediately reassigns the child's PPID to PID 1 (systemd or init) or a subreaper process, which will eventually reap the child when it finishes.
