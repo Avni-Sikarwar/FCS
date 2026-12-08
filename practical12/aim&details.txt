@@ -1,0 +1,49 @@
+Student Name: Avni Sikarwar
+Roll No.: 2610990082
+Section: G9
+
+AIM:
+To understand the concept of virtualization by
+creating and using a virtual machine in a
+virtualization environment.
+
+SOFTWARE REQUIREMENTS:
+1. Computer or Laptop
+2. VirtualBox / VMware Workstation
+3. Ubuntu Linux ISO Image
+4. Minimum 8 GB RAM (Recommended)
+5. Sufficient Free Disk Space
+6. Internet Connection
+
+OBJECTIVES:
+1. To understand the concept of virtualization.
+2. To study the working of virtual machines.
+3. To understand the role of a hypervisor.
+4. To install virtualization software.
+5. To create and configure a virtual machine.
+6. To install an operating system in the VM.
+7. To perform basic operations inside the VM.
+
+IMPORTANT CONCEPTS:
+1. Virtualization
+2. Virtual Machine (VM)
+3. Hypervisor
+4. Host Operating System
+5. Guest Operating System
+6. Virtual CPU and RAM
+7. Virtual Hard Disk
+
+PRACTICAL ACTIVITIES:
+1. Install Oracle VirtualBox.
+2. Download an Ubuntu ISO image.
+3. Create a new virtual machine.
+4. Allocate RAM and virtual storage.
+5. Attach the Ubuntu ISO image.
+6. Install Ubuntu in the virtual machine.
+7. Start and use the virtual machine.
+8. Perform basic Linux operations.
+
+RESULT:
+Successfully understood the concept of
+virtualization by creating and using a virtual
+machine in a virtualization environment.
