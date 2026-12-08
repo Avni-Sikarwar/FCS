@@ -1,0 +1,24 @@
+Student Name: Avni Sikarwar
+Roll No.: 2610990082
+Section: G9
+
+AIM:
+To analyze computer system performance by
+monitoring CPU utilization, memory usage, disk
+activity, and running processes using Linux
+commands such as top, htop, vmstat, iostat and free.
+
+REQUIREMENTS:
+1. Linux / Ubuntu
+2. Terminal
+3. System monitoring utilities
+
+OBJECTIVES:
+1. Monitor CPU utilization.
+2. Check memory usage.
+3. Monitor disk activity.
+4. View running processes.
+
+RESULT:
+Successfully analyzed system performance using
+Linux monitoring commands.
