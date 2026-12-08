@@ -1,0 +1,19 @@
+Student Name: Avni Sikarwar
+
+Roll Number: 2610990082
+
+Section: G9
+
+
+
+Aim : Write programs to create and manage processes using system calls such as fork(), exec(), and wait(). Study parent-child relationships and process lifecycle behaviour in Linux.
+
+
+
+REPOSITORY STRUCTURE
+
+1. Aim&Details.txt         - Contains student credentials and experiment aim.
+
+2. Theory.txt              - Theoretical guide covering process lifecycle, system calls, and process states.
+
+3. process_management.c    - C program demonstrating fork(), wait(), exec(), orphan, and zombie process behaviours.
