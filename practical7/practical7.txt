@@ -1,0 +1,87 @@
+INTRODUCTION TO VERSION CONTROL AND GIT
+
+1. VERSION CONTROL
+
+Version control is a system that records changes made
+to files over time. It helps developers track changes,
+restore previous versions, and collaborate on projects.
+
+2. WHAT IS GIT?
+
+Git is a free and open-source distributed version
+control system used to manage and track changes
+in software development projects.
+
+3. BASIC GIT CONCEPTS
+
+Repository:
+A repository stores project files and their history.
+
+Working Directory:
+The location where files are created and modified.
+
+Staging Area:
+The area where changes are prepared before committing.
+
+Commit:
+A saved snapshot of the staged changes.
+
+Commit History:
+A record of previous commits made in the repository.
+
+4. FUNDAMENTAL GIT COMMANDS
+
+git --version
+Displays the installed Git version.
+
+git init
+Creates a new Git repository.
+
+git status
+Displays the current status of the repository.
+
+git add filename
+Adds a file to the staging area.
+
+git add .
+Stages all changes in the current directory.
+
+git commit -m "message"
+Saves staged changes in the repository.
+
+git log
+Displays the complete commit history.
+
+git log --oneline
+Displays commit history in a short format.
+
+git diff
+Displays changes that have not been staged.
+
+5. BASIC GIT WORKFLOW
+
+Working Directory
+        |
+        v
+   Staging Area
+        |
+        v
+  Local Repository
+
+6. ADVANTAGES OF GIT
+
+1. Tracks changes in project files.
+2. Maintains project history.
+3. Helps restore previous versions.
+4. Supports teamwork and collaboration.
+5. Allows developers to manage different
+   versions of a project.
+
+7. CONCLUSION
+
+Git is an important version control system used
+in software development. It helps developers
+manage project files and maintain their history.
+Repository creation, staging, committing, and
+viewing commit history are fundamental Git
+operations.
