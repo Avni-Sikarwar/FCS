@@ -1,0 +1,142 @@
+INTRODUCTION TO CLOUD COMPUTING
+
+1. INTRODUCTION
+
+Cloud computing is a technology that allows
+users to access computing resources such as
+servers, storage, databases, networking, and
+software through the internet.
+
+It provides on-demand services without requiring
+users to maintain all physical infrastructure.
+
+2. CHARACTERISTICS OF CLOUD COMPUTING
+
+1. On-demand self-service.
+2. Broad network access.
+3. Resource pooling.
+4. Rapid elasticity.
+5. Measured service.
+
+3. CLOUD SERVICE MODELS
+
+A. INFRASTRUCTURE AS A SERVICE (IaaS)
+
+IaaS provides virtualized computing resources
+such as virtual machines, storage, and networks.
+
+Examples:
+- Amazon EC2
+- Microsoft Azure Virtual Machines
+- Google Compute Engine
+
+B. PLATFORM AS A SERVICE (PaaS)
+
+PaaS provides a platform for developers to build,
+test, deploy, and manage applications.
+
+Examples:
+- Google App Engine
+- Heroku
+- Azure App Service
+
+C. SOFTWARE AS A SERVICE (SaaS)
+
+SaaS provides ready-to-use software applications
+over the internet.
+
+Examples:
+- Gmail
+- Google Docs
+- Microsoft 365
+- Salesforce
+
+4. CLOUD DEPLOYMENT MODELS
+
+A. PUBLIC CLOUD
+
+Cloud infrastructure is provided by a third-party
+provider and shared among multiple customers.
+
+Examples:
+AWS, Microsoft Azure, Google Cloud.
+
+B. PRIVATE CLOUD
+
+Cloud infrastructure is dedicated to a single
+organization.
+
+It provides greater control over infrastructure
+and configuration.
+
+C. HYBRID CLOUD
+
+Hybrid cloud combines public and private cloud
+environments.
+
+It allows organizations to use both environments
+according to their requirements.
+
+D. COMMUNITY CLOUD
+
+Community cloud infrastructure is shared by
+organizations with common requirements such
+as security, compliance, or operational needs.
+
+5. HANDS-ON ACTIVITIES
+
+Activity 1:
+Open a cloud-based application such as Google Docs.
+
+Activity 2:
+Create a document and save it using cloud storage.
+
+Activity 3:
+Observe how the document can be accessed through
+the internet from different devices.
+
+Activity 4:
+Explore IaaS, PaaS, and SaaS examples.
+
+Activity 5:
+Identify public, private, hybrid, and community
+cloud deployment models.
+
+Activity 6:
+Create a local folder named CloudStorage and
+store a sample text file to understand the concept
+of file storage.
+
+6. ADVANTAGES OF CLOUD COMPUTING
+
+1. Cost efficiency.
+2. Scalability and flexibility.
+3. Remote accessibility.
+4. Data backup and recovery.
+5. Easy collaboration.
+6. Reduced hardware maintenance.
+
+7. DIFFERENCE BETWEEN CLOUD SERVICE MODELS
+
+IaaS:
+Provides computing infrastructure.
+
+PaaS:
+Provides an application development platform.
+
+SaaS:
+Provides ready-to-use software applications.
+
+8. CONCLUSION
+
+Cloud computing provides flexible and scalable
+computing resources over the internet.
+
+The IaaS, PaaS, and SaaS service models provide
+different levels of computing services.
+
+Public, private, hybrid, and community clouds
+represent different deployment approaches.
+
+The basic concepts of cloud computing were
+studied and explored through hands-on activities.
