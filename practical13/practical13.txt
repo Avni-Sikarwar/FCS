@@ -1,0 +1,43 @@
+LINUX SYSTEM PERFORMANCE MONITORING
+
+1. INTRODUCTION
+
+System monitoring helps analyze CPU, memory,
+disk usage and running processes.
+
+2. IMPORTANT COMMANDS
+
+top:
+Displays running processes and CPU usage.
+
+htop:
+Provides an interactive process monitor.
+
+vmstat:
+Displays memory, CPU and system statistics.
+
+iostat:
+Displays CPU and disk input/output statistics.
+
+free:
+Displays RAM and swap memory usage.
+
+ps:
+Displays running processes.
+
+df -h:
+Displays disk space usage.
+
+3. PRACTICAL STEPS
+
+1. Open Linux terminal.
+2. Execute top to monitor processes.
+3. Execute free -h to check memory.
+4. Execute vmstat to view system statistics.
+5. Execute iostat to monitor disk activity.
+6. Observe CPU and memory utilization.
+
+4. CONCLUSION
+
+System performance was analyzed successfully
+using Linux monitoring commands.
