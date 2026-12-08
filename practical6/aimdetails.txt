@@ -1,0 +1,21 @@
+Student Name  : Avni Sikarwar
+
+Roll Number   : 2610990082
+
+Section       : G9
+
+
+
+Aim           : Implement Linux memory management commands: Overview, free, vmstat, Memory Allocation System Calls (malloc, sbrk). Analyse how memory is allocated and utilized by running processes.
+
+
+
+REPOSITORY STRUCTURE
+
+1. Aim&Details.txt          - Contains student credentials and experiment aim.
+
+2. Theory.txt               - Theoretical guide covering Linux memory architecture, free, vmstat, malloc(), sbrk(), and /proc process memory analysis.
+
+3. memory_commands_demo.sh  - Shell script demonstrating free, vmstat, and running process memory inspection.
+
+4. memory_allocation.c      - C program demonstrating dynamic heap allocation using sbrk() and malloc() while analyzing RSS/VSZ memory usage.
