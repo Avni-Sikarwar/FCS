@@ -1,0 +1,16 @@
+EXPERIMENT DETAILS
+
+Student Name: Avni Sikarwar
+Roll Number: 2610990082
+Section: G9
+Aim: Execute Directory-oriented commands: cd, pwd, mkdir, rmdir and their options.
+
+
+
+REPOSITORY STRUCTURE
+
+1. Aim&Details.txt             - Contains student credentials and experiment aim.
+
+2. Theory.txt                  - Theoretical guide and command options for directory commands.
+
+3. directory_commands_demo.sh  - Executable shell script demonstrating the commands.
