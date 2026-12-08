@@ -1,0 +1,51 @@
+Step 1: Installation of Linux Linux can be installed on Windows using 
+Windows Subsystem for Linux (WSL).  
+1. Open Windows PowerShell as Administrator.  
+2. Execute the following command: wsl --install -d Ubuntu  
+3. Restart the system if required.  
+4. Open Ubuntu from the Start Menu.  
+5. Create a username and password when prompted. 
+Step 2: Configuration of Linux After installing Ubuntu, update the system 
+packages using the following 
+command: sudo apt update To upgrade the installed packages, execute: sudo 
+apt upgrade These commands update the package list and install the latest 
+available updates. Step 3: Installation of Basic Utilities To install essential 
+development tools, execute: sudo apt install build-essential This package 
+includes GCC compiler, G++ compiler and Make utility.
+
+Step 4: Customisation of Linux Linux provides various options for 
+customisation. Some basic customisations include: 
+1. Changing the terminal 
+appearance. 
+2. Changing the terminal colour scheme. 
+3. Creating shortcuts 
+using aliases. 
+4. Changing the working directory. 
+5. Customising the shell prompt. For example, the following command creates a shortcut: alias ll='ls 
+la' Now, whenever we execute ll, it displays files and directories in detailed 
+format.
+a) Introduction to GCC compiler: Basics of GCC, Compilation of program, 
+Execution of program  
+Objective: To provide students with a foundational understanding of the GNU 
+Compiler Collection (GCC) toolchain, demystifying how human-readable 
+C/C++ source code translates into architecture-specific machine binaries, and 
+establishing core command-line proficiency required for system-level 
+programming and debugging. 
+
+
+Installation of GCC on Linux  
+By default, it comes with the most Linux distributions. We can verify it by 
+executing the below command:  
+1. gcc -version The above command will display the installed version of the 
+GCC tool. If it is not installed, follow the below steps to install it: 
+Step 1: Update the package list: 
+To update the package list, execute the following command:  
+1. sudo apt update
+
+Step 2: Install the build-essential package: 
+ It contains various packages such as gcc, g++, and make utility. Execute the 
+below command to install it: 
+ 1. sudo apt install build-essential
+ Step 3: Verify the installation: 
+To verify the installation, execute the gcc -version command as follows:  
+1. gcc  --version
