@@ -1,0 +1,156 @@
+INTRODUCTION TO VIRTUALIZATION
+
+1. INTRODUCTION
+
+Virtualization is a technology that allows a
+single physical computer to run multiple virtual
+machines independently.
+
+Each virtual machine behaves like a separate
+computer and can run its own operating system
+and applications.
+
+2. WHAT IS A VIRTUAL MACHINE?
+
+A Virtual Machine (VM) is a software-based
+computer that uses virtualized hardware resources.
+
+It contains:
+1. Virtual CPU
+2. Virtual RAM
+3. Virtual Hard Disk
+4. Virtual Network Adapter
+5. Guest Operating System
+
+3. WHAT IS A HYPERVISOR?
+
+A hypervisor is software that creates and manages
+virtual machines by allocating physical hardware
+resources.
+
+TYPES OF HYPERVISORS:
+
+Type 1 Hypervisor:
+Runs directly on physical hardware.
+
+Examples:
+1. VMware ESXi
+2. Microsoft Hyper-V
+3. Xen
+
+Type 2 Hypervisor:
+Runs as an application on a host operating system.
+
+Examples:
+1. Oracle VirtualBox
+2. VMware Workstation
+
+4. IMPORTANT VIRTUALIZATION CONCEPTS
+
+Host Operating System:
+The operating system installed on the physical
+computer.
+
+Guest Operating System:
+The operating system installed inside a VM.
+
+Virtual CPU:
+A portion of the host processor allocated
+to the virtual machine.
+
+Virtual RAM:
+Memory allocated to the virtual machine.
+
+Virtual Hard Disk:
+A file or virtual storage device used by the VM.
+
+5. STEPS TO CREATE A VIRTUAL MACHINE
+
+1. Download and install Oracle VirtualBox.
+2. Download an Ubuntu ISO image.
+3. Open VirtualBox.
+4. Select the New option.
+5. Enter a virtual machine name.
+6. Select Linux as the operating system.
+7. Allocate memory (RAM).
+8. Configure virtual hard disk storage.
+9. Attach the Ubuntu ISO image.
+10. Start the virtual machine.
+11. Install Ubuntu.
+12. Restart and use the virtual machine.
+
+6. BASIC OPERATIONS INSIDE THE VM
+
+pwd:
+Displays the current directory.
+
+ls:
+Lists files and directories.
+
+mkdir:
+Creates a directory.
+
+touch:
+Creates an empty file.
+
+cat:
+Displays file contents.
+
+uname -a:
+Displays system information.
+
+free -h:
+Displays memory information.
+
+df -h:
+Displays disk usage.
+
+hostname:
+Displays the system hostname.
+
+7. ADVANTAGES OF VIRTUALIZATION
+
+1. Better hardware utilization.
+2. Reduced hardware costs.
+3. Multiple operating systems on one computer.
+4. Easy testing and development.
+5. Isolation between virtual machines.
+6. Easy backup and recovery.
+
+8. PRACTICAL ACTIVITIES
+
+Activity 1:
+Install VirtualBox on the host computer.
+
+Activity 2:
+Download the Ubuntu ISO image.
+
+Activity 3:
+Create a new virtual machine.
+
+Activity 4:
+Allocate RAM and storage.
+
+Activity 5:
+Install Ubuntu inside the VM.
+
+Activity 6:
+Start the virtual machine and log in.
+
+Activity 7:
+Execute basic Linux commands.
+
+Activity 8:
+Observe CPU, memory, and disk information.
+
+9. CONCLUSION
+
+Virtualization allows multiple virtual machines
+to operate on a single physical computer.
+
+A hypervisor manages the allocation of hardware
+resources to virtual machines.
+
+In this experiment, the concept of virtualization
+was studied by creating and using a virtual
+machine in a virtualization environment.
