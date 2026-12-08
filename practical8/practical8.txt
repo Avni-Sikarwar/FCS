@@ -1,0 +1,101 @@
+1. INTRODUCTION
+
+Linux is an open-source operating system.
+It provides a command-line interface (CLI)
+that allows users to interact with the system
+by entering commands in the terminal.
+
+2. DIRECTORY NAVIGATION COMMANDS
+
+pwd:
+Displays the current working directory.
+
+ls:
+Lists files and directories.
+
+ls -l:
+Displays files in detailed format.
+
+cd:
+Changes the current directory.
+
+cd ..:
+Moves to the parent directory.
+
+3. FILE AND DIRECTORY MANAGEMENT
+
+mkdir:
+Creates a new directory.
+
+touch:
+Creates an empty file.
+
+cp:
+Copies files from one location to another.
+
+mv:
+Moves or renames files and directories.
+
+rm:
+Removes files.
+
+rmdir:
+Removes an empty directory.
+
+4. FILE VIEWING COMMANDS
+
+cat:
+Displays the complete contents of a file.
+
+head:
+Displays the first lines of a file.
+
+tail:
+Displays the last lines of a file.
+
+less:
+Displays file contents page by page.
+
+5. COMMAND HELP
+
+man:
+Displays the manual page of a command.
+
+--help:
+Displays help information about a command.
+
+Example:
+ls --help
+
+6. BASIC LINUX COMMAND EXAMPLES
+
+pwd
+ls
+mkdir TestFolder
+cd TestFolder
+touch sample.txt
+echo "Hello Linux" > sample.txt
+cat sample.txt
+cp sample.txt copy.txt
+mv copy.txt renamed.txt
+ls -l
+cd ..
+man ls
+
+7. ADVANTAGES OF LINUX COMMAND LINE
+
+1. Provides efficient system interaction.
+2. Supports file and directory management.
+3. Allows automation using shell scripts.
+4. Provides powerful command-line utilities.
+5. Helps users manage system resources.
+
+8. CONCLUSION
+
+Linux command-line operations are useful for
+managing files and directories, navigating
+through the file system, viewing file contents,
+and obtaining command documentation.
+
+The basic Linux commands were studied and
+executed successfully through the terminal.
