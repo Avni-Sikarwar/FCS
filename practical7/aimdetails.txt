@@ -1,0 +1,22 @@
+Student Name: Avni Sikarwar
+Roll No.: 2610990082
+Section: G9
+
+Experiment Title:
+Introduction to Version Control System Using Git
+
+Aim:
+To understand the basic concepts of version control
+and perform fundamental Git operations such as
+repository creation, staging, committing, and
+viewing commit history.
+
+Objectives:
+
+1. To understand the concept of version control.
+2. To learn about Git and its importance.
+3. To create and initialize a Git repository.
+4. To learn how to stage files using git add.
+5. To save changes using git commit.
+6. To view commit history using git log.
+7. To understand the basic Git workflow.
