@@ -1,0 +1,49 @@
+Student Name: Avni Sikarwar
+Roll No.: 2610990082
+Section: G9
+
+AIM:
+To understand the basic concepts of cloud
+computing, including cloud service models (IaaS,
+PaaS, SaaS) and deployment models through hands-
+on activities.
+
+SOFTWARE REQUIREMENTS:
+1. Computer or Laptop
+2. Internet Connection
+3. Web Browser
+4. Cloud Computing Platform
+5. Terminal / Command Prompt
+
+OBJECTIVES:
+1. To understand the concept of cloud computing.
+2. To study cloud service models.
+3. To understand IaaS, PaaS, and SaaS.
+4. To study different cloud deployment models.
+5. To explore cloud-based applications.
+6. To perform basic hands-on cloud activities.
+7. To understand the advantages of cloud computing.
+
+CLOUD SERVICE MODELS:
+1. IaaS - Infrastructure as a Service.
+2. PaaS - Platform as a Service.
+3. SaaS - Software as a Service.
+
+CLOUD DEPLOYMENT MODELS:
+1. Public Cloud.
+2. Private Cloud.
+3. Hybrid Cloud.
+4. Community Cloud.
+
+HANDS-ON ACTIVITIES:
+1. Access a cloud-based application.
+2. Create and store a file using cloud storage.
+3. Explore cloud service models.
+4. Identify different cloud deployment models.
+5. Observe the accessibility of cloud resources.
+
+RESULT:
+Successfully understood the basic concepts
+of cloud computing, including IaaS, PaaS, SaaS,
+and different cloud deployment models through
+hands-on activities.
