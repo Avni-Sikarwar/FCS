@@ -1,0 +1,8 @@
+Student Name: Avni Sikarwar
+Roll No.: 2610990082
+Section: G9
+
+AIM:
+To create and manage a GitHub repository and
+synchronize local and remote repositories using
+basic Git commands.
