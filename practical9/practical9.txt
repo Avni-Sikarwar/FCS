@@ -1,0 +1,36 @@
+AIM: 
+To create and manage a GitHub repository and
+synchronize local and remote repositories using
+basic Git commands.
+SOFTWARE REQUIREMENTS:
+1. Git
+2. GitHub Account
+3. Command Prompt / Terminal
+4. Internet Connection
+5. Text Editor
+
+OBJECTIVES:
+1. To understand GitHub and remote repositories.
+2. To create a repository on GitHub.
+3. To connect a local repository with a remote repository.
+4. To upload local files to GitHub.
+5. To download changes from a remote repository.
+6. To synchronize local and remote repositories.
+7. To understand basic Git push and pull operations.
+
+COMMANDS USED:
+1. git init - Initialize a local repository.
+2. git add . - Stage all changes.
+3. git commit -m "message" - Save changes.
+4. git remote add origin URL - Add remote repository.
+5. git remote -v - Display remote repository details.
+6. git branch -M main - Rename the current branch.
+7. git push -u origin main - Upload changes to GitHub.
+8. git pull origin main - Download and merge remote changes.
+9. git clone URL - Copy a remote repository locally.
+10. git status - Check repository status.
+
+RESULT:
+Successfully created and managed a GitHub
+repository and synchronized local and remote
+repositories using basic Git commands.
