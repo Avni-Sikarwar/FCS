@@ -1,0 +1,31 @@
+
+EXPERIMENT DETAILS
+
+Student Name: Avni Sikarwar
+Roll No.: 2610990082
+Section: G9
+
+Experiment Title:
+Basic Commands of Linux Operating System
+
+Aim:
+To study and understand the basic commands of Linux OS, including:
+
+1. Navigation Commands:
+   ls, cd
+
+2. File Manipulation Commands:
+   cp, mv, rm
+
+3. File Viewing Commands:
+   cat, less
+
+4. Command Information:
+   whereis, whatis
+
+Objective:
+To learn the syntax, purpose, working and
+different options of basic Linux commands
+and gain practical knowledge of navigating
+directories, managing files and viewing
+file contents using the Linux terminal.
